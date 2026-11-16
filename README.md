@@ -1,6 +1,6 @@
 # PetruWorkout
 
-Plataforma web de captación de clientes para un entrenador personal de calistenia, con sistema de tracking propio y dashboard analítico basado en Six Sigma.
+Plataforma web de captación de clientes para un entrenador personal de calistenia, con sistema de tracking propio y dashboar.
 
 🌐 **Producción:** [petrucalistenia.com](https://petrucalistenia.com)
 
@@ -32,7 +32,6 @@ Plataforma web de captación de clientes para un entrenador personal de calisten
 
 **Dashboard administrativo**
 - Embudo de conversión (visita → clic → reserva)
-- Métricas Six Sigma: DPMO, Nivel Sigma, RTY, IC Wilson al 95%
 - Distribución de clics por botón y por fuente de tráfico
 - Gráfico de tendencia temporal (Plotly)
 - Filtros por período y fuente
